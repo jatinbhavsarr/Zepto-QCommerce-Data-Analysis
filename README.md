@@ -1,4 +1,5 @@
 # ⚡ Zepto Q-Commerce SQL Analysis
+![Background Image](https://github.com/MadhurDwivedi/Zepto_QCommerce_SQL_Analysis/blob/main/Background%20Image.jpg)
 ## 📌 Project Objective
 The objective of this project is to analyze q-commerce product and inventory data using SQL to understand pricing strategy, discount effectiveness, stock availability, and category-wise revenue potential.
 
